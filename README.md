@@ -1,7 +1,5 @@
 # AndroidCE 1.3 — Cheat Engine для Android (root)
 
-MR.BARIN • сделано на заказ для канала t.me/skull21x03x32
-
 ## Как устроено
 ```
 UI (APK, обычное приложение)

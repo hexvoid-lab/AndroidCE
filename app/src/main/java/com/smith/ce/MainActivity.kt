@@ -124,7 +124,6 @@ class MainActivity : AppCompatActivity() {
         b.btnStop.setOnClickListener { Thread { RootShell.call("CANCEL") }.start() }
         b.btnMemView.setOnClickListener { openMemoryView(0L) }
         b.btnAddAddr.setOnClickListener { addAddressDialog { d, a, t -> addEntry(Entry(d, a, t)) } }
-        b.footer.setOnClickListener { openChannel() }
         b.cbFast.setOnCheckedChangeListener { _, on -> b.etAlign.isEnabled = on }
         b.optToggle.setOnClickListener {
             val show = b.optPanel.visibility != View.VISIBLE
@@ -202,15 +201,13 @@ class MainActivity : AppCompatActivity() {
             }
         }
         b.menuHelp.setOnClickListener {
-            popup(it, listOf("About", "Telegram channel")) { i ->
+            popup(it, listOf("About")) { i ->
                 when (i) {
                     0 -> AlertDialog.Builder(this)
                         .setTitle("AndroidCE 1.3")
-                        .setMessage("Cheat Engine core for Android (root).\n\nMR.BARIN  •  сделано на заказ для канала\nt.me/skull21x03x32")
+                        .setMessage("Cheat Engine core for Android (root).")
                         .setPositiveButton("OK", null)
-                        .setNeutralButton("Открыть канал") { _, _ -> openChannel() }
                         .show()
-                    1 -> openChannel()
                 }
             }
         }
@@ -221,11 +218,6 @@ class MainActivity : AppCompatActivity() {
         items.forEachIndexed { i, s -> pm.menu.add(0, i, i, s) }
         pm.setOnMenuItemClickListener { onPick(it.itemId); true }
         pm.show()
-    }
-
-    private fun openChannel() {
-        try { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.channel_url)))) }
-        catch (e: Exception) { Toast.makeText(this, "Не удалось открыть ссылку", Toast.LENGTH_SHORT).show() }
     }
 
     // ---------- Process ----------
