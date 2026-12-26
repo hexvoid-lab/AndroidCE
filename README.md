@@ -1,5 +1,7 @@
 # AndroidCE 1.3 — Cheat Engine для Android (root)
 
+**[Скачать APK](https://github.com/hexvoid-lab/AndroidCE/releases/latest)**
+
 ## Как устроено
 ```
 UI (APK, обычное приложение)
