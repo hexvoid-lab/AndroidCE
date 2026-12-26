@@ -1,0 +1,10 @@
+AndroidCE
+Copyright 2026 MR.BARIN (https://github.com/hexvoid-lab)
+Original repository: https://github.com/hexvoid-lab/AndroidCE
+
+Licensed under the Apache License, Version 2.0.
+Derivative works and redistributions must keep this attribution
+(see section 4 of the License).
+
+This product includes the Capstone disassembly framework (BSD license),
+see app/src/main/cpp/capstone/LICENSE.TXT and LICENSE_LLVM.TXT.

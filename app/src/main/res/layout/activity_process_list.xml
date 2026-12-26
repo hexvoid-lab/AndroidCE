@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ce_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Process List"
+        android:textColor="@color/ce_text"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <Button android:id="@+id/tabApps" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Applications" />
+        <Button android:id="@+id/tabProcs" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_weight="1" android:text="Processes" />
+        <Button android:id="@+id/btnRefresh" style="@style/CeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:text="Refresh" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etSearch"
+        style="@style/CeEdit"
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_marginTop="6dp"
+        android:hint="filter…"
+        android:inputType="text" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/procList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_sunken" />
+
+    <TextView
+        android:id="@+id/procStatus"
+        style="@style/CeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="4dp"
+        android:text="…" />
+</LinearLayout>

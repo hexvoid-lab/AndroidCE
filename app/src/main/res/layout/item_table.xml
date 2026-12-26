@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="30dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:foreground="?attr/selectableItemBackground">
+
+    <CheckBox
+        android:id="@+id/cbActive"
+        android:layout_width="34dp"
+        android:layout_height="wrap_content"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingLeft="0dp" />
+
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.2"
+        android:paddingLeft="3dp"
+        android:singleLine="true"
+        android:ellipsize="end"
+        android:textColor="@color/ce_text"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvAddr"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.9"
+        android:paddingLeft="3dp"
+        android:fontFamily="monospace"
+        android:singleLine="true"
+        android:textColor="@color/ce_green"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvType"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.1"
+        android:paddingLeft="3dp"
+        android:singleLine="true"
+        android:textColor="@color/ce_text"
+        android:textSize="11sp" />
+
+    <TextView
+        android:id="@+id/tvValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:paddingLeft="3dp"
+        android:paddingRight="3dp"
+        android:fontFamily="monospace"
+        android:singleLine="true"
+        android:textColor="@color/ce_text"
+        android:textSize="12sp" />
+</LinearLayout>

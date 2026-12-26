@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ce_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:id="@+id/mvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Memory Viewer"
+        android:textColor="@color/ce_text"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/mvGoto" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Goto address" />
+        <Button android:id="@+id/mvRegions" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_weight="1" android:text="Memory regions" />
+        <Button android:id="@+id/mvRefresh" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_weight="1" android:text="Refresh" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:orientation="horizontal">
+        <Button android:id="@+id/mvMode" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Disassembler" />
+        <Button android:id="@+id/mvThumb" style="@style/CeButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:layout_weight="1" android:text="Mode: ARM" android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/mvHeader"
+        style="@style/CeHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="monospace"
+        android:text="Address       00 01 02 03 04 05 06 07  Text" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mvList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_sunken" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/mvDis"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_sunken"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/mvHint"
+        style="@style/CeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="4dp"
+        android:text="Tap a row to edit bytes" />
+</LinearLayout>

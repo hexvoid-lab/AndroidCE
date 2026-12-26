@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AndroidCE" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#3399FF</item>
+        <item name="colorPrimaryDark">#F0F0F0</item>
+        <item name="colorAccent">#3399FF</item>
+        <item name="android:windowBackground">@color/ce_bg</item>
+        <item name="android:statusBarColor">@color/ce_bg</item>
+        <item name="android:navigationBarColor">@color/ce_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/ce_text</item>
+    </style>
+
+    <style name="CeButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/bg_button</item>
+        <item name="android:textColor">@color/ce_btn_text</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="CeEdit" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/bg_sunken</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/ce_text</item>
+        <item name="android:padding">5dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+
+    <style name="CeLabel">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ce_text</item>
+    </style>
+
+    <style name="CeMenu">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/ce_text</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="CeHeader">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/ce_text</item>
+        <item name="android:background">@drawable/bg_header</item>
+        <item name="android:paddingLeft">4dp</item>
+        <item name="android:paddingRight">4dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:singleLine">true</item>
+    </style>
+
+    <style name="CeCheck" parent="Widget.AppCompat.CompoundButton.CheckBox">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ce_text</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:paddingLeft">2dp</item>
+    </style>
+</resources>

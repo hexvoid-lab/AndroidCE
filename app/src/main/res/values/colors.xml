@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B5E20</color>
+    <color name="ic_launcher_foreground">#FFFFFF</color>
+
+    <!-- Классическая палитра окна Cheat Engine 6.x -->
+    <color name="ce_bg">#F0F0F0</color>
+    <color name="ce_face">#E1E1E1</color>
+    <color name="ce_border">#ADADAD</color>
+    <color name="ce_sunken_border">#828790</color>
+    <color name="ce_header">#EDEDED</color>
+    <color name="ce_divider">#D5D5D5</color>
+    <color name="ce_text">#000000</color>
+    <color name="ce_text_dis">#838383</color>
+    <color name="ce_sel">#3399FF</color>
+    <color name="ce_red">#FF0000</color>
+    <color name="ce_green">#008000</color>
+    <color name="ce_blue">#0000C8</color>
+    <color name="ce_footer">#5A5A5A</color>
+</resources>

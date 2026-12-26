@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ce_bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <TextView
+        android:id="@+id/psTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="Pointer scan"
+        android:textColor="@color/ce_text"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView style="@style/CeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Max level " />
+        <EditText android:id="@+id/psDepth" style="@style/CeEdit" android:layout_width="0dp" android:layout_height="30dp" android:layout_weight="1" android:inputType="number" android:maxLength="1" android:text="3" />
+        <TextView style="@style/CeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:text="Max offset (hex) " />
+        <EditText android:id="@+id/psMaxOff" style="@style/CeEdit" android:layout_width="0dp" android:layout_height="30dp" android:layout_weight="1" android:text="400" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView style="@style/CeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Max results " />
+        <EditText android:id="@+id/psMaxRes" style="@style/CeEdit" android:layout_width="0dp" android:layout_height="30dp" android:layout_weight="1" android:inputType="number" android:text="2000" />
+        <Button android:id="@+id/psStart" style="@style/CeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:text="Scan" />
+        <Button android:id="@+id/psStop" style="@style/CeButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4dp" android:enabled="false" android:text="Stop" />
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/psProgress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_marginTop="6dp"
+        android:max="100" />
+
+    <TextView
+        android:id="@+id/psStatus"
+        style="@style/CeLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:text="Нажмите Scan" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/psList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_sunken" />
+</LinearLayout>
